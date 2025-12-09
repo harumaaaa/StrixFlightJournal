@@ -1,0 +1,38 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+
+namespace StrixFlightJournal.Views.People
+{
+    /// <summary>
+    /// Interaction logic for PeopleTabControl.xaml
+    /// </summary>
+    public partial class PeopleTabControl : UserControl
+    {
+        public PeopleTabControl()
+        {
+            InitializeComponent();
+        }
+
+        private void AddPersonButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void LoadImage_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+    }
+}

@@ -1,0 +1,92 @@
+﻿<Window x:Class="StrixFlightJournal.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:StrixFlightJournal"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:aircraft="clr-namespace:StrixFlightJournal.Views.Aircraft"
+        xmlns:logbook="clr-namespace:StrixFlightJournal.Views.Logbook"
+        xmlns:people="clr-namespace:StrixFlightJournal.Views.People"
+        xmlns:places="clr-namespace:StrixFlightJournal.Views.Places"
+        xmlns:types="clr-namespace:StrixFlightJournal.Views.Types"
+        mc:Ignorable="d"
+        Title="Strix"
+        Height="Auto" 
+        Width="Auto"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <TabControl Style="{StaticResource MaterialDesignTabControl}">
+
+            <!-- Logbook -->
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <materialDesign:PackIcon Kind="Notebook" Width="20" Height="20"/>
+                        <TextBlock Text="Logbook" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+
+                <TabItem.Content>
+                    <logbook:LogbookTabControl />
+                </TabItem.Content>
+            </TabItem>
+
+            <!-- Types -->
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <materialDesign:PackIcon Kind="Airplane" Width="20" Height="20"/>
+                        <TextBlock Text="Types" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+
+                <TabItem.Content>
+                    <types:TypesTabControl />
+                </TabItem.Content>
+            </TabItem>
+
+            <!-- Aircraft -->
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <materialDesign:PackIcon Kind="AirplaneTakeoff" Width="20" Height="20"/>
+                        <TextBlock Text="Aircraft" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+                <TabItem.Content>
+                    <aircraft:AircraftTabControl />
+                </TabItem.Content>
+            </TabItem>
+
+            <!-- Places -->
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <materialDesign:PackIcon Kind="Map" Width="20" Height="20"/>
+                        <TextBlock Text="Places" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+
+                <TabItem.Content>
+                    <places:PlacesTabControl />
+                </TabItem.Content>
+            </TabItem>
+
+            <!-- People -->
+            <TabItem>
+                <TabItem.Header>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <materialDesign:PackIcon Kind="Account" Width="20" Height="20"/>
+                        <TextBlock Text="People" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </TabItem.Header>
+
+                <TabItem.Content>
+                    <people:PeopleTabControl />
+                </TabItem.Content>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

@@ -1,0 +1,48 @@
+﻿<UserControl x:Class="StrixFlightJournal.Views.Logbook.LogbookTableControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:logbook="clr-namespace:StrixFlightJournal.Views.Logbook"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" 
+             d:DesignWidth="800">
+    <Border BorderBrush="#FF3A3D40"
+            BorderThickness="1"
+            Margin="2"
+            VerticalAlignment="Stretch"
+            HorizontalAlignment="Stretch"
+            Background="White">
+
+        <ScrollViewer HorizontalScrollBarVisibility="Auto"
+                      VerticalScrollBarVisibility="Auto"
+                      CanContentScroll="True"
+                      VerticalAlignment="Stretch">
+
+            <DataGrid AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      HeadersVisibility="All"
+                      GridLinesVisibility="All"
+                      IsReadOnly="True"
+                      RowHeight="28"
+                      MinHeight="200"
+                      HorizontalAlignment="Stretch"
+                      VerticalAlignment="Stretch">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Дата" Width="100" Binding="{Binding Date}"/>
+                    <DataGridTextColumn Header="Борт" Width="120" Binding="{Binding Aircraft}"/>
+                    <DataGridTextColumn Header="Тип" Width="100" Binding="{Binding Type}"/>
+                    <DataGridTextColumn Header="Откуда" Width="100" Binding="{Binding From}"/>
+                    <DataGridTextColumn Header="Куда" Width="100" Binding="{Binding To}"/>
+                    <DataGridTextColumn Header="Вылет" Width="100" Binding="{Binding Departure}"/>
+                    <DataGridTextColumn Header="Прилёт" Width="100" Binding="{Binding Arrival}"/>
+                    <DataGridTextColumn Header="Налёт" Width="100" Binding="{Binding TotalTime}"/>
+                    <DataGridTextColumn Header="Командир" Width="150" Binding="{Binding Captain}"/>
+                    <DataGridTextColumn Header="Комментарий" Width="200" Binding="{Binding Comment}"/>
+                </DataGrid.Columns>
+
+            </DataGrid>
+        </ScrollViewer>
+    </Border>
+</UserControl>
